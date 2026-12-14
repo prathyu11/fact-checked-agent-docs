@@ -1,4 +1,4 @@
-# gleif-doc-kit
+# fact-checked-agent-docs
 
 An agent skill that writes standard technical documents from verified data facts, a check that every number in those documents is true, and a publisher that sends only checked documents to Confluence.
 
