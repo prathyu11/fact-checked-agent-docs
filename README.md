@@ -94,3 +94,7 @@ The agent writes a different document each run. The check is what stays the same
 - ⬜ Make the agent cite the fact key behind each number, so the check can verify the label too
 - ⬜ Live publishing to Confluence Cloud, with the API token kept in the system keychain, and a refusal to overwrite pages a person edited after the last sync
 - ⬜ `wiki_to_md`: pull pages back from Confluence into Markdown
+
+## Copyright
+
+© 2026 Prathyusha Kodumagulla. All rights reserved. This code is shared for viewing only. No licence is granted to use, copy, modify or distribute it.
