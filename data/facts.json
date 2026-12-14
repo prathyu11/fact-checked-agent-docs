@@ -1,0 +1,48 @@
+{
+  "parent_lei": "549300NUB6D2R1ITYR45",
+  "parent_name": "Hasbro, Inc.",
+  "golden_copy_date": "2026-12-13T16:00:00Z",
+  "fetched_at": "2026-12-14T01:06:45.433940+00:00",
+  "subsidiary_count": 26,
+  "country_count": 16,
+  "jurisdiction_count": 18,
+  "subsidiaries_by_country": {
+    "US": 4,
+    "CA": 3,
+    "GB": 3,
+    "NL": 3,
+    "HK": 2,
+    "CN": 1,
+    "CO": 1,
+    "IE": 1,
+    "AE": 1,
+    "ES": 1,
+    "PE": 1,
+    "PL": 1,
+    "CH": 1,
+    "DE": 1,
+    "CL": 1,
+    "FR": 1
+  },
+  "entity_status_counts": {
+    "ACTIVE": 26
+  },
+  "registration_status_counts": {
+    "ISSUED": 17,
+    "LAPSED": 9
+  },
+  "lapsed_registration_count": 9,
+  "corroboration_level_counts": {
+    "FULLY_CORROBORATED": 25,
+    "ENTITY_SUPPLIED_ONLY": 1
+  },
+  "missing_values": {
+    "legal_name": 0,
+    "jurisdiction": 0,
+    "legal_form": 0,
+    "legal_address_country": 0,
+    "headquarters_country": 0
+  },
+  "duplicate_lei_count": 0,
+  "duplicate_name_count": 0
+}

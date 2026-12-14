@@ -1,0 +1,3734 @@
+{
+  "fetched_at": "2026-12-14T01:06:45.433940+00:00",
+  "golden_copy_date": "2026-12-13T16:00:00Z",
+  "parent": {
+    "type": "lei-records",
+    "id": "549300NUB6D2R1ITYR45",
+    "attributes": {
+      "lei": "549300NUB6D2R1ITYR45",
+      "entity": {
+        "legalName": {
+          "name": "Hasbro, Inc.",
+          "language": "en"
+        },
+        "otherNames": [
+          {
+            "name": "Hasbro Bradley, Inc.",
+            "language": "en",
+            "type": "PREVIOUS_LEGAL_NAME"
+          },
+          {
+            "name": "HASBRO INDUSTRIES, INC.",
+            "language": "en",
+            "type": "PREVIOUS_LEGAL_NAME"
+          },
+          {
+            "name": "Hassenfield Bros., Inc.",
+            "language": "en",
+            "type": "PREVIOUS_LEGAL_NAME"
+          }
+        ],
+        "transliteratedOtherNames": [],
+        "legalAddress": {
+          "language": "en",
+          "addressLines": [
+            "C/O TARRANT SIBLEY",
+            "1027 NEWPORT AVENUE"
+          ],
+          "addressNumber": null,
+          "addressNumberWithinBuilding": null,
+          "mailRouting": null,
+          "city": "PAWTUCKET",
+          "region": "US-RI",
+          "country": "US",
+          "postalCode": "02861"
+        },
+        "headquartersAddress": {
+          "language": "en",
+          "addressLines": [
+            "1027 NEWPORT AVENUE"
+          ],
+          "addressNumber": null,
+          "addressNumberWithinBuilding": null,
+          "mailRouting": null,
+          "city": "PAWTUCKET",
+          "region": "US-RI",
+          "country": "US",
+          "postalCode": "02861"
+        },
+        "registeredAt": {
+          "id": "RA000633",
+          "other": null
+        },
+        "registeredAs": "000015908",
+        "jurisdiction": "US-RI",
+        "category": "GENERAL",
+        "legalForm": {
+          "id": "QMI2",
+          "other": null
+        },
+        "associatedEntity": {
+          "lei": null,
+          "name": null
+        },
+        "status": "ACTIVE",
+        "expiration": {
+          "date": null,
+          "reason": null
+        },
+        "successorEntity": {
+          "lei": null,
+          "name": null
+        },
+        "successorEntities": [],
+        "creationDate": "1926-01-08T00:00:00Z",
+        "subCategory": null,
+        "otherAddresses": [],
+        "eventGroups": []
+      },
+      "registration": {
+        "initialRegistrationDate": "2013-01-24T15:25:00Z",
+        "lastUpdateDate": "2026-12-01T19:35:49Z",
+        "status": "ISSUED",
+        "nextRenewalDate": "2027-12-13T17:24:00Z",
+        "managingLou": "5493001KJTIIGC8Y1R12",
+        "corroborationLevel": "FULLY_CORROBORATED",
+        "validatedAt": {
+          "id": "RA000633",
+          "other": null
+        },
+        "validatedAs": "000015908",
+        "otherValidationAuthorities": []
+      },
+      "bic": null,
+      "mic": null,
+      "ocid": "us_ri/000015908",
+      "qcc": null,
+      "gem": null,
+      "permid": "4295904144",
+      "openSupplyHub": null,
+      "spglobal": [
+        "277746"
+      ],
+      "conformityFlag": "CONFORMING"
+    },
+    "relationships": {
+      "managing-lou": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/managing-lou"
+        }
+      },
+      "lei-issuer": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/lei-issuer"
+        }
+      },
+      "field-modifications": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/field-modifications"
+        }
+      },
+      "direct-parent": {
+        "links": {
+          "reporting-exception": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/direct-parent-reporting-exception"
+        }
+      },
+      "ultimate-parent": {
+        "links": {
+          "reporting-exception": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/ultimate-parent-reporting-exception"
+        }
+      },
+      "direct-children": {
+        "links": {
+          "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/direct-child-relationships",
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/direct-children"
+        }
+      },
+      "ultimate-children": {
+        "links": {
+          "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/ultimate-child-relationships",
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/ultimate-children"
+        }
+      },
+      "isins": {
+        "links": {
+          "related": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45/isins"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.gleif.org/api/v1/lei-records/549300NUB6D2R1ITYR45"
+    }
+  },
+  "children": [
+    {
+      "type": "lei-records",
+      "id": "254900CVZAJ4Q6S0MY86",
+      "attributes": {
+        "lei": "254900CVZAJ4Q6S0MY86",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO ENTERTAINMENT CANADA INC.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "2645 Skymark Ave"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mississauga",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "L4W 5A4"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2645 Skymark Ave"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Mississauga",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "L4W 5A4"
+          },
+          "registeredAt": {
+            "id": "RA000079",
+            "other": null
+          },
+          "registeredAs": "1001450727",
+          "jurisdiction": "CA-ON",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "O90R",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2025-12-30T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2026-04-09T14:21:07Z",
+          "lastUpdateDate": "2026-04-09T14:21:07Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-04-09T14:21:07Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000079",
+            "other": null
+          },
+          "validatedAs": "1001450727",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ca_on/1001450727",
+        "qcc": null,
+        "gem": null,
+        "permid": "6000096388",
+        "openSupplyHub": null,
+        "spglobal": [
+          "1874490912"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900CVZAJ4Q6S0MY86"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "254900GTW3SFUSHQDB19",
+      "attributes": {
+        "lei": "254900GTW3SFUSHQDB19",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro Consumer Products Licensing Limited",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "4 The Square",
+              "Stockley Park",
+              "Uxbridge"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "UB11 1ET"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "4 The Square",
+              "Stockley Park",
+              "Uxbridge"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "London",
+            "region": null,
+            "country": "GB",
+            "postalCode": "UB11 1ET"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "12470215",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-02-18T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2024-03-11T15:24:15Z",
+          "lastUpdateDate": "2026-02-18T08:59:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-03-11T15:24:15Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "12470215",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/12470215",
+        "qcc": "QGB9MA358Y",
+        "gem": null,
+        "permid": "5086601809",
+        "openSupplyHub": null,
+        "spglobal": [
+          "1773829316"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/254900GTW3SFUSHQDB19"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300TERSZ455M1Q633",
+      "attributes": {
+        "lei": "549300TERSZ455M1Q633",
+        "entity": {
+          "legalName": {
+            "name": "ENTERTAINMENT ONE LTD.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "134 Peter Street",
+              "Suite 700"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Toronto",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5V 2H2"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "134 Peter Street",
+              "Suite 700"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Toronto",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5V 2H2"
+          },
+          "registeredAt": {
+            "id": "RA000072",
+            "other": null
+          },
+          "registeredAs": "1259624-5",
+          "jurisdiction": "CA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "UDLA",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2020-12-28T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2021-02-12T21:32:00Z",
+          "lastUpdateDate": "2025-01-14T13:30:03Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2025-01-13T17:24:00Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000072",
+            "other": null
+          },
+          "validatedAs": "1259624-5",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ca/12596245",
+        "qcc": "QCAQWR7DRD",
+        "gem": null,
+        "permid": "5073345571",
+        "openSupplyHub": null,
+        "spglobal": [
+          "7654173"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300TERSZ455M1Q633"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300QG4ZGQZEPI6M66",
+      "attributes": {
+        "lei": "549300QG4ZGQZEPI6M66",
+        "entity": {
+          "legalName": {
+            "name": "ENTERTAINMENT ONE TELEVISION PRODUCTIONS LTD.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "700-134 PETER STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Toronto",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5V 2H2"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "700-134 PETER STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Toronto",
+            "region": "CA-ON",
+            "country": "CA",
+            "postalCode": "M5V 2H2"
+          },
+          "registeredAt": {
+            "id": "RA000079",
+            "other": null
+          },
+          "registeredAs": "1702804",
+          "jurisdiction": "CA-ON",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "O90R",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2006-06-20T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-06-05T21:30:00Z",
+          "lastUpdateDate": "2024-05-11T01:30:40Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "529900F6BNUR3RJ2WH29",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000079",
+            "other": null
+          },
+          "validatedAs": "1702804",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ca_on/1702804",
+        "qcc": null,
+        "gem": null,
+        "permid": "5074643161",
+        "openSupplyHub": null,
+        "spglobal": [
+          "1773830910"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300QG4ZGQZEPI6M66"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300I6RU6YCXF45F50",
+      "attributes": {
+        "lei": "549300I6RU6YCXF45F50",
+        "entity": {
+          "legalName": {
+            "name": "DELUXE PICTURES LLC",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "DELUXE PICTURES",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "720 14TH STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "SACRAMENTO",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "95814"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2700 Pennsylvania Avenue, Suite 1000"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Santa Monica",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "90404"
+          },
+          "registeredAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "registeredAs": "202107410537",
+          "jurisdiction": "US-CA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "EI4J",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1987-12-17T05:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-05-26T21:31:00Z",
+          "lastUpdateDate": "2024-05-11T13:30:02Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "validatedAs": "202107410537",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_ca/202107410537",
+        "qcc": null,
+        "gem": null,
+        "permid": "5063100986",
+        "openSupplyHub": null,
+        "spglobal": [
+          "281143742"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300I6RU6YCXF45F50"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "5493004BF1JUHT35R160",
+      "attributes": {
+        "lei": "5493004BF1JUHT35R160",
+        "entity": {
+          "legalName": {
+            "name": "ENTERTAINMENT ONE TELEVISION USA LLC",
+            "language": "en"
+          },
+          "otherNames": [
+            {
+              "name": "ENTERTAINMENT ONE TELEVISION USA INC",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "720 14TH STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Sacramento",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "95814"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2700 Pennsylvania Avenue"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Santa Monica",
+            "region": "US-CA",
+            "country": "US",
+            "postalCode": "90404"
+          },
+          "registeredAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "registeredAs": "202107410465",
+          "jurisdiction": "US-CA",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "EI4J",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2002-03-06T05:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2020-05-26T14:37:00Z",
+          "lastUpdateDate": "2024-05-11T13:30:02Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000598",
+            "other": null
+          },
+          "validatedAs": "202107410465",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_ca/202107410465",
+        "qcc": null,
+        "gem": null,
+        "permid": "5070768828",
+        "openSupplyHub": null,
+        "spglobal": [
+          "205257875"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/5493004BF1JUHT35R160"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "5493004O32XQZZUOJO63",
+      "attributes": {
+        "lei": "5493004O32XQZZUOJO63",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO TRADING (CHINA) CO., LTD.",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "zh",
+            "addressLines": [
+              "42 \u697c",
+              "\u7b2c 15 \u53f7",
+              "\u6253\u6d66\u8def"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "\u4e0a\u6d77",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "200023"
+          },
+          "headquartersAddress": {
+            "language": "zh",
+            "addressLines": [
+              "42 \u697c",
+              "\u7b2c 15 \u53f7",
+              "\u6253\u6d66\u8def"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "\u4e0a\u6d77",
+            "region": "CN-SH",
+            "country": "CN",
+            "postalCode": "200023"
+          },
+          "registeredAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "registeredAs": "91310000676203641P",
+          "jurisdiction": "CN",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "8888",
+            "other": "\u6709\u9650\u8d23\u4efb\u516c\u53f8"
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-06-26T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "FLOOR 42",
+                "NO. 15",
+                "DAPU ROAD"
+              ],
+              "city": "SHANGHAI",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "200023"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "FLOOR 42",
+                "NO. 15",
+                "DAPU ROAD"
+              ],
+              "city": "SHANGHAI",
+              "region": "CN-SH",
+              "country": "CN",
+              "postalCode": "200023"
+            }
+          ],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2019-04-11T14:35:00Z",
+          "lastUpdateDate": "2026-12-01T19:35:49Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-12-13T00:00:00Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000092",
+            "other": null
+          },
+          "validatedAs": "91310000676203641P",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QCN0V32QQE",
+        "gem": null,
+        "permid": "5034751317",
+        "openSupplyHub": null,
+        "spglobal": [
+          "134646698"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "reporting-exception": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/direct-parent-reporting-exception"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/5493004O32XQZZUOJO63"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300UKZK3DC3JFLZ22",
+      "attributes": {
+        "lei": "549300UKZK3DC3JFLZ22",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO COLOMBIA S A S",
+            "language": "es"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "15 Piso",
+              "Calle 100",
+              "#70G-65 Suba"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bogota",
+            "region": "CO-DC",
+            "country": "CO",
+            "postalCode": "110221"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "15 Piso",
+              "Calle 100",
+              "#70G-65 Suba"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Bogota",
+            "region": "CO-DC",
+            "country": "CO",
+            "postalCode": "110221"
+          },
+          "registeredAt": {
+            "id": "RA000093",
+            "other": null
+          },
+          "registeredAs": "900362742-4",
+          "jurisdiction": "CO",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "KYVO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2010-06-10T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2018-07-20T14:31:00Z",
+          "lastUpdateDate": "2026-06-01T04:43:02Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-26T17:10:59Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000093",
+            "other": null
+          },
+          "validatedAs": "900362742-4",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "permid": "5037354104",
+        "openSupplyHub": null,
+        "spglobal": [
+          "245125419"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300UKZK3DC3JFLZ22"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300XLZJR36423E695",
+      "attributes": {
+        "lei": "549300XLZJR36423E695",
+        "entity": {
+          "legalName": {
+            "name": "BOULDER MEDIA LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "14 HAWKINS STREET",
+              "DUBLIN 2"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBLIN",
+            "region": "IE-D",
+            "country": "IE",
+            "postalCode": "D02 WT29"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "14 HAWKINS STREET",
+              "DUBLIN 2"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBLIN",
+            "region": "IE-D",
+            "country": "IE",
+            "postalCode": "D02 WT29"
+          },
+          "registeredAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "registeredAs": "330805",
+          "jurisdiction": "IE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "MNQ7",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": null,
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2016-10-13T01:52:00Z",
+          "lastUpdateDate": "2023-07-31T17:11:36Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2019-07-20T00:31:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000402",
+            "other": null
+          },
+          "validatedAs": "330805",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "ie/330805",
+        "qcc": "QIE4F0SUXB",
+        "gem": null,
+        "permid": "5051397281",
+        "openSupplyHub": null,
+        "spglobal": [
+          "374461090"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300XLZJR36423E695"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "5493007I2DHOX1HZ0092",
+      "attributes": {
+        "lei": "5493007I2DHOX1HZ0092",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO MENA FZE",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "PO BOX 5003330",
+              "2ND FLOOR PVAXX BUILDING WORKSTATION NO. 27, JEBEL ALI FREE ZONE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBAI",
+            "region": "AE-DU",
+            "country": "AE",
+            "postalCode": null
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "2ND FLOOR",
+              "PVAXX BUILDING WORKSTATION NO 27 FACILITY B34BS33WS227, JEBEL ALI FREE ZONE"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "DUBAI",
+            "region": "AE-DU",
+            "country": "AE",
+            "postalCode": null
+          },
+          "registeredAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "registeredAs": null,
+          "jurisdiction": "AE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "8888",
+            "other": "FREE ZONE ESTABLISHMENT"
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": null,
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2016-05-07T01:53:00Z",
+          "lastUpdateDate": "2023-07-31T17:11:36Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2019-04-27T02:20:00Z",
+          "managingLou": "213800WAVVOPS85N2205",
+          "corroborationLevel": "ENTITY_SUPPLIED_ONLY",
+          "validatedAt": {
+            "id": "RA999999",
+            "other": null
+          },
+          "validatedAs": null,
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QAEYXRNX87",
+        "gem": null,
+        "permid": "5057840952",
+        "openSupplyHub": null,
+        "spglobal": [
+          "335737836"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/5493007I2DHOX1HZ0092"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300MT0GI44YF7LB29",
+      "attributes": {
+        "lei": "549300MT0GI44YF7LB29",
+        "entity": {
+          "legalName": {
+            "name": "ENTERTAINMENT ONE UK HOLDINGS LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "45 WARREN STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1T 6AG"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "45 WARREN STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1T 6AG"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "06269098",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-06-05T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2014-08-01T01:52:00Z",
+          "lastUpdateDate": "2024-05-11T13:30:02Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "06269098",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/06269098",
+        "qcc": "QGBFV5W81C",
+        "gem": null,
+        "permid": "5000867059",
+        "openSupplyHub": null,
+        "spglobal": [
+          "111402596"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/ultimate-parent"
+          }
+        },
+        "direct-children": {
+          "links": {
+            "relationship-records": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/direct-child-relationships",
+            "related": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29/direct-children"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300MT0GI44YF7LB29"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300LOLS62WKJJ7U54",
+      "attributes": {
+        "lei": "549300LOLS62WKJJ7U54",
+        "entity": {
+          "legalName": {
+            "name": "ENTERTAINMENT ONE UK LIMITED",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "45 WARREN STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1T 6AG"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "45 WARREN STREET"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LONDON",
+            "region": null,
+            "country": "GB",
+            "postalCode": "W1T 6AG"
+          },
+          "registeredAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "registeredAs": "02989602",
+          "jurisdiction": "GB",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "H0PO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1994-11-14T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2014-01-30T00:47:00Z",
+          "lastUpdateDate": "2024-05-11T13:30:02Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000585",
+            "other": null
+          },
+          "validatedAs": "02989602",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "gb/02989602",
+        "qcc": "QGB99RA6WD",
+        "gem": null,
+        "permid": "5036777689",
+        "openSupplyHub": null,
+        "spglobal": [
+          "7727172"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300LOLS62WKJJ7U54"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "5493000I2JI09JMGXH22",
+      "attributes": {
+        "lei": "5493000I2JI09JMGXH22",
+        "entity": {
+          "legalName": {
+            "name": "AURUM PRODUCCIONES SA",
+            "language": "es"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "10 PLANTA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MADRID",
+            "region": null,
+            "country": "ES",
+            "postalCode": "28036"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "10 PLANTA"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "MADRID",
+            "region": null,
+            "country": "ES",
+            "postalCode": "28036"
+          },
+          "registeredAt": {
+            "id": "RA000535",
+            "other": null
+          },
+          "registeredAs": "A81025942",
+          "jurisdiction": "ES",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "5RDO",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2014-01-16T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2014-01-17T15:24:00Z",
+          "lastUpdateDate": "2026-10-26T19:51:36Z",
+          "status": "LAPSED",
+          "nextRenewalDate": "2024-05-10T17:46:52Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000535",
+            "other": null
+          },
+          "validatedAs": "A81025942",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "es/81025942",
+        "qcc": "QES0XC7P1V",
+        "gem": null,
+        "permid": "4296924479",
+        "openSupplyHub": null,
+        "spglobal": [
+          "9858897"
+        ],
+        "conformityFlag": "NON_CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/5493000I2JI09JMGXH22"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "54930058LIMFSJIOLQ48",
+      "attributes": {
+        "lei": "54930058LIMFSJIOLQ48",
+        "entity": {
+          "legalName": {
+            "name": "WIZARDS OF THE COAST LLC",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O THE CORPORATION TRUST COMPANY",
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "4616502",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "HZEH",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-10-28T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-12-28T03:19:00Z",
+          "lastUpdateDate": "2026-06-01T04:43:02Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-26T17:10:59Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "4616502",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/4616502",
+        "qcc": null,
+        "gem": null,
+        "permid": "5000660980",
+        "openSupplyHub": null,
+        "spglobal": [
+          "691515"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/54930058LIMFSJIOLQ48"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300LCWINXRXHGG885",
+      "attributes": {
+        "lei": "549300LCWINXRXHGG885",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO PERU S.R.L.",
+            "language": "es"
+          },
+          "otherNames": [
+            {
+              "name": "PU Corp S.R.L.",
+              "language": "es",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "AV. JORGE BASADRE NRO. 347",
+              "PISO 7, BLOQUE 703-704-705 OFICI. 07-108",
+              "SAN ISIDRO"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LIMA",
+            "region": "PE-LMA",
+            "country": "PE",
+            "postalCode": "15073"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "AV. JORGE BASADRE NRO. 347",
+              "PISO 7, BLOQUE 703-704-705 OFICI. 07-108",
+              "SAN ISIDRO"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LIMA",
+            "region": "PE-LMA",
+            "country": "PE",
+            "postalCode": "15073"
+          },
+          "registeredAt": {
+            "id": "RA000689",
+            "other": null
+          },
+          "registeredAs": "20523317815",
+          "jurisdiction": "PE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "73C0",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2009-09-22T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2025-06-13T00:00:00Z",
+                  "recordedDate": "2025-06-13T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "validationReference": "https://e-consultaruc.sunat.gob.pe/cl-ti-itmrconsruc/jcrS00Alias",
+                  "effectiveDate": "2023-07-04T00:00:00Z",
+                  "recordedDate": "2023-07-04T00:00:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-11-16T03:16:00Z",
+          "lastUpdateDate": "2026-06-01T04:43:02Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-03T17:49:34Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000689",
+            "other": null
+          },
+          "validatedAs": "20523317815",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "permid": "5034760222",
+        "openSupplyHub": null,
+        "spglobal": [
+          "251758466"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300LCWINXRXHGG885"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300HTISZLXX2W3A85",
+      "attributes": {
+        "lei": "549300HTISZLXX2W3A85",
+        "entity": {
+          "legalName": {
+            "name": "\u5b69\u4e4b\u5bf6\u9060\u6771\u6709\u9650\u516c\u53f8",
+            "language": "zh"
+          },
+          "otherNames": [
+            {
+              "name": "HASBRO BRADLEY FAR EAST LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            },
+            {
+              "name": "HASBRO BRADLEY FAR EAST (1987) LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            },
+            {
+              "name": "AVIVA HASBRO (INTERNATIONAL) LIMITED",
+              "language": "en",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [
+            {
+              "name": "HASBRO FAR EAST LIMITED",
+              "language": "zh",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "12th Floor",
+              "World Commerce Centre",
+              "11, Canton Road",
+              "Harbour City, Yau Tsim Mong"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Hong Kong",
+            "region": null,
+            "country": "HK",
+            "postalCode": "999077"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "12th Floor",
+              "World Commerce Centre",
+              "11, Canton Road",
+              "Harbour City, Yau Tsim Mong"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Hong Kong",
+            "region": null,
+            "country": "HK",
+            "postalCode": "999077"
+          },
+          "registeredAt": {
+            "id": "RA000389",
+            "other": null
+          },
+          "registeredAs": "05246772",
+          "jurisdiction": "HK",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "254M",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1977-08-12T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "1992-11-19T00:00:00Z",
+                  "recordedDate": "2026-06-01T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "1988-06-16T00:00:00Z",
+                  "recordedDate": "2026-06-01T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            },
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "1987-05-05T00:00:00Z",
+                  "recordedDate": "2026-06-01T00:00:00Z",
+                  "type": "CHANGE_LEGAL_NAME",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-11-16T03:15:00Z",
+          "lastUpdateDate": "2026-06-01T04:43:04Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-06-26T17:10:59Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000389",
+            "other": null
+          },
+          "validatedAs": "05246772",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QHKG1405MC",
+        "gem": null,
+        "permid": "5000361400",
+        "openSupplyHub": null,
+        "spglobal": [
+          "30684196"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300HTISZLXX2W3A85"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300HJ5EKVL0KBSG45",
+      "attributes": {
+        "lei": "549300HJ5EKVL0KBSG45",
+        "entity": {
+          "legalName": {
+            "name": "\"HASBRO POLAND\" SP\u00d3\u0141KA Z OGRANICZON\u0104 ODPOWIEDZIALNO\u015aCI\u0104",
+            "language": "pl"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "\"HASBRO POLAND\" LIMITED LIABILITY COMPANY",
+              "language": "pl",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "pl",
+            "addressLines": [
+              "ul. ALEJE JEROZOLIMSKIE nr. 93 lok."
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WARSZAWA",
+            "region": "PL-14",
+            "country": "PL",
+            "postalCode": "02-001"
+          },
+          "headquartersAddress": {
+            "language": "pl",
+            "addressLines": [
+              "ul. ALEJE JEROZOLIMSKIE nr. 93 lok."
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WARSZAWA",
+            "region": "PL-14",
+            "country": "PL",
+            "postalCode": "02-001"
+          },
+          "registeredAt": {
+            "id": "RA000484",
+            "other": null
+          },
+          "registeredAs": "0000086070",
+          "jurisdiction": "PL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "O7XB",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2002-01-30T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "ALEJE JEROZOLIMSKIE 93"
+              ],
+              "city": "WARSZAWA",
+              "region": "PL-14",
+              "country": "PL",
+              "postalCode": "02-001"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "ALEJE JEROZOLIMSKIE 93"
+              ],
+              "city": "WARSZAWA",
+              "region": "PL-14",
+              "country": "PL",
+              "postalCode": "02-001"
+            }
+          ],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:26:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000484",
+            "other": null
+          },
+          "validatedAs": "0000086070",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "pl/0000086070",
+        "qcc": "QPLS8GEEX3",
+        "gem": null,
+        "permid": "5056433204",
+        "openSupplyHub": null,
+        "spglobal": [
+          "146077445"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300HJ5EKVL0KBSG45"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300PC6B5T4JJERR98",
+      "attributes": {
+        "lei": "549300PC6B5T4JJERR98",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro Emerging Markets B.V.",
+            "language": "nl"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "registeredAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "registeredAs": "34286328",
+          "jurisdiction": "NL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "54M6",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2007-12-18T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:26:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "validatedAs": "34286328",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "nl/34286328",
+        "qcc": "QNLJT5QBGN",
+        "gem": null,
+        "permid": "5034751709",
+        "openSupplyHub": null,
+        "spglobal": [
+          "226769953"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300PC6B5T4JJERR98"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "5493001SM83LWA8LKF04",
+      "attributes": {
+        "lei": "5493001SM83LWA8LKF04",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro Holding SA",
+            "language": "fr"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O Hasbro SA",
+              "Rue Emile-Boechat 31"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Delemont",
+            "region": "CH-JU",
+            "country": "CH",
+            "postalCode": "2800"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Rue Emile-Boechat 31"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Delemont",
+            "region": "CH-JU",
+            "country": "CH",
+            "postalCode": "2800"
+          },
+          "registeredAt": {
+            "id": "RA000549",
+            "other": null
+          },
+          "registeredAs": "CHE-101.133.348",
+          "jurisdiction": "CH",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "MVII",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1999-07-30T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:26:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000549",
+            "other": null
+          },
+          "validatedAs": "CHE-101.133.348",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QCHPJ5H8A3",
+        "gem": null,
+        "permid": "5000400833",
+        "openSupplyHub": null,
+        "spglobal": [
+          "22386964"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/5493001SM83LWA8LKF04"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300IUGJ3JF8L03M95",
+      "attributes": {
+        "lei": "549300IUGJ3JF8L03M95",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro International Holdings B.V.",
+            "language": "nl"
+          },
+          "otherNames": [
+            {
+              "name": "TRS Diepenveen B.V.",
+              "language": "nl",
+              "type": "PREVIOUS_LEGAL_NAME"
+            }
+          ],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "registeredAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "registeredAs": "24316375",
+          "jurisdiction": "NL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "54M6",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2001-01-03T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:26:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "validatedAs": "24316375",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "nl/24316375",
+        "qcc": "QNLR4FJ076",
+        "gem": null,
+        "permid": "5000037758",
+        "openSupplyHub": null,
+        "spglobal": [
+          "30685607"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300IUGJ3JF8L03M95"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "54930023JGEWKPUWUB15",
+      "attributes": {
+        "lei": "54930023JGEWKPUWUB15",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro European Trading B.V.",
+            "language": "nl"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "DE ENTREE 240"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "AMSTERDAM",
+            "region": "NL-NH",
+            "country": "NL",
+            "postalCode": "1101 EE"
+          },
+          "registeredAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "registeredAs": "34319600",
+          "jurisdiction": "NL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "54M6",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2008-12-08T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:26:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:24Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000463",
+            "other": null
+          },
+          "validatedAs": "34319600",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "nl/34319600",
+        "qcc": "QNLSB9YMUA",
+        "gem": null,
+        "permid": "5000661664",
+        "openSupplyHub": null,
+        "spglobal": [
+          "226769626"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/54930023JGEWKPUWUB15"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300QHQLWODJOYXY70",
+      "attributes": {
+        "lei": "549300QHQLWODJOYXY70",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO STUDIOS LLC",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "C/O THE CORPORATION TRUST COMPANY",
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "CORPORATION TRUST CENTER",
+              "1209 ORANGE ST"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "WILMINGTON",
+            "region": "US-DE",
+            "country": "US",
+            "postalCode": "19801"
+          },
+          "registeredAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "registeredAs": "4716643",
+          "jurisdiction": "US-DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "HZEH",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2009-08-04T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:25:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000602",
+            "other": null
+          },
+          "validatedAs": "4716643",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "us_de/4716643",
+        "qcc": null,
+        "gem": null,
+        "permid": "5000660461",
+        "openSupplyHub": null,
+        "spglobal": [
+          "171192336"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300QHQLWODJOYXY70"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300W7TVOL98WRYT11",
+      "attributes": {
+        "lei": "549300W7TVOL98WRYT11",
+        "entity": {
+          "legalName": {
+            "name": "Hasbro Deutschland GmbH",
+            "language": "de"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "FRANKFURTER STRASSE 233"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "NEU-ISENBURG",
+            "region": "DE-HE",
+            "country": "DE",
+            "postalCode": "63263"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "FRANKFURTER STRASSE 233"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "NEU-ISENBURG",
+            "region": "DE-HE",
+            "country": "DE",
+            "postalCode": "63263"
+          },
+          "registeredAt": {
+            "id": "RA000313",
+            "other": null
+          },
+          "registeredAs": "HRB 9533",
+          "jurisdiction": "DE",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "2HBR",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "2002-10-28T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": [
+            {
+              "groupType": "STANDALONE",
+              "events": [
+                {
+                  "validationDocuments": "SUPPORTING_DOCUMENTS",
+                  "effectiveDate": "2022-11-16T00:00:00Z",
+                  "recordedDate": "2022-11-16T00:00:00Z",
+                  "type": "CHANGE_LEGAL_ADDRESS",
+                  "status": "COMPLETED"
+                }
+              ]
+            }
+          ]
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:25:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:22Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000313",
+            "other": null
+          },
+          "validatedAs": "HRB 9533",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "de/M1114_HRB9533",
+        "qcc": "QDENX5CA3V",
+        "gem": null,
+        "permid": "5000426735",
+        "openSupplyHub": null,
+        "spglobal": [
+          "5721370"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300W7TVOL98WRYT11"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300IVKUDAIQQW0R58",
+      "attributes": {
+        "lei": "549300IVKUDAIQQW0R58",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO CHILE LIMITADA",
+            "language": "en"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "Rosario Norte 555",
+              "Piso 22"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Las Condes",
+            "region": "CL-RM",
+            "country": "CL",
+            "postalCode": "7561115"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "Rosario Norte 555",
+              "Piso 22"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Las Condes",
+            "region": "CL-RM",
+            "country": "CL",
+            "postalCode": "7561115"
+          },
+          "registeredAt": {
+            "id": "RA000787",
+            "other": null
+          },
+          "registeredAs": "78934680-1",
+          "jurisdiction": "CL",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "CVDP",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1996-12-13T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:25:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:23Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000787",
+            "other": null
+          },
+          "validatedAs": "78934680-1",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": null,
+        "gem": null,
+        "permid": "5000389555",
+        "openSupplyHub": null,
+        "spglobal": [
+          "30685508"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300IVKUDAIQQW0R58"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300F3LKDAKIM4RD37",
+      "attributes": {
+        "lei": "549300F3LKDAKIM4RD37",
+        "entity": {
+          "legalName": {
+            "name": "\u5b69\u4e4b\u5bf6\u73a9\u5177\u767e\u8ca8\u9999\u6e2f\u6709\u9650\u516c\u53f8",
+            "language": "zh"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [
+            {
+              "name": "HASBRO HONG KONG LIMITED",
+              "language": "zh",
+              "type": "PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME"
+            }
+          ],
+          "legalAddress": {
+            "language": "en",
+            "addressLines": [
+              "1106-7",
+              "World Commerce Centre",
+              "Tsim Sha Tsui",
+              "Yau Tsim Mong"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Hong Kong",
+            "region": null,
+            "country": "HK",
+            "postalCode": "999077"
+          },
+          "headquartersAddress": {
+            "language": "en",
+            "addressLines": [
+              "1106-7",
+              "World Commerce Centre",
+              "Tsim Sha Tsui",
+              "Yau Tsim Mong"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "Hong Kong",
+            "region": null,
+            "country": "HK",
+            "postalCode": "999077"
+          },
+          "registeredAt": {
+            "id": "RA000389",
+            "other": null
+          },
+          "registeredAs": "05750054",
+          "jurisdiction": "HK",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "254M",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1978-07-14T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:25:00Z",
+          "lastUpdateDate": "2026-02-18T08:59:22Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000389",
+            "other": null
+          },
+          "validatedAs": "05750054",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": null,
+        "qcc": "QHKD9DVB7J",
+        "gem": null,
+        "permid": "5056428096",
+        "openSupplyHub": null,
+        "spglobal": [
+          "226770199"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300F3LKDAKIM4RD37"
+      }
+    },
+    {
+      "type": "lei-records",
+      "id": "549300ZZELWBX2CHTM38",
+      "attributes": {
+        "lei": "549300ZZELWBX2CHTM38",
+        "entity": {
+          "legalName": {
+            "name": "HASBRO FRANCE",
+            "language": "fr"
+          },
+          "otherNames": [],
+          "transliteratedOtherNames": [],
+          "legalAddress": {
+            "language": "fr",
+            "addressLines": [
+              "SAVOIE TECHNOL\u00e8C"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LE BOURGET-DU-LAC",
+            "region": "FR-73",
+            "country": "FR",
+            "postalCode": "73370"
+          },
+          "headquartersAddress": {
+            "language": "fr",
+            "addressLines": [
+              "TECHNOL\u00e8C"
+            ],
+            "addressNumber": null,
+            "addressNumberWithinBuilding": null,
+            "mailRouting": null,
+            "city": "LE BOURGET-DU-LAC",
+            "region": "FR-73",
+            "country": "FR",
+            "postalCode": "73370"
+          },
+          "registeredAt": {
+            "id": "RA000192",
+            "other": null
+          },
+          "registeredAs": "746 220 623",
+          "jurisdiction": "FR",
+          "category": "GENERAL",
+          "legalForm": {
+            "id": "6CHY",
+            "other": null
+          },
+          "associatedEntity": {
+            "lei": null,
+            "name": null
+          },
+          "status": "ACTIVE",
+          "expiration": {
+            "date": null,
+            "reason": null
+          },
+          "successorEntity": {
+            "lei": null,
+            "name": null
+          },
+          "successorEntities": [],
+          "creationDate": "1962-11-19T00:00:00Z",
+          "subCategory": null,
+          "otherAddresses": [
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_LEGAL_ADDRESS",
+              "addressLines": [
+                "SAVOIE TECHNOLAC"
+              ],
+              "city": "LE BOURGET-DU-LAC",
+              "region": "FR-73",
+              "country": "FR",
+              "postalCode": "73370"
+            },
+            {
+              "fieldType": "OtherAddress",
+              "language": "en",
+              "type": "ALTERNATIVE_LANGUAGE_HEADQUARTERS_ADDRESS",
+              "addressLines": [
+                "SAVOIE TECHNOLAC"
+              ],
+              "city": "LE BOURGET-DU-LAC",
+              "region": "FR-73",
+              "country": "FR",
+              "postalCode": "73370"
+            }
+          ],
+          "eventGroups": []
+        },
+        "registration": {
+          "initialRegistrationDate": "2013-01-24T15:25:00Z",
+          "lastUpdateDate": "2026-12-09T20:54:02Z",
+          "status": "ISSUED",
+          "nextRenewalDate": "2027-02-27T17:34:18Z",
+          "managingLou": "5493001KJTIIGC8Y1R12",
+          "corroborationLevel": "FULLY_CORROBORATED",
+          "validatedAt": {
+            "id": "RA000192",
+            "other": null
+          },
+          "validatedAs": "746 220 623",
+          "otherValidationAuthorities": []
+        },
+        "bic": null,
+        "mic": null,
+        "ocid": "fr/746220623",
+        "qcc": "QFRW5CTPEW",
+        "gem": null,
+        "permid": "5000387868",
+        "openSupplyHub": null,
+        "spglobal": [
+          "5547419"
+        ],
+        "conformityFlag": "CONFORMING"
+      },
+      "relationships": {
+        "managing-lou": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/managing-lou"
+          }
+        },
+        "lei-issuer": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/lei-issuer"
+          }
+        },
+        "field-modifications": {
+          "links": {
+            "related": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/field-modifications"
+          }
+        },
+        "direct-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/direct-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/direct-parent"
+          }
+        },
+        "ultimate-parent": {
+          "links": {
+            "relationship-record": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/ultimate-parent-relationship",
+            "lei-record": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38/ultimate-parent"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.gleif.org/api/v1/lei-records/549300ZZELWBX2CHTM38"
+      }
+    }
+  ]
+}

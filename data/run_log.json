@@ -1,0 +1,10 @@
+{
+  "lei": "549300NUB6D2R1ITYR45",
+  "start_time": "2026-12-14T01:06:43.479961+00:00",
+  "status": "success",
+  "api_calls": 2,
+  "retries": 0,
+  "records_fetched": 27,
+  "end_time": "2026-12-14T01:06:45.440771+00:00",
+  "duration_seconds": 1.96
+}
