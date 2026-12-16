@@ -3,8 +3,9 @@
 Usage: python3 scripts/check.py docs/data-quality-report.md
 
 Checks:
-1. Faithfulness: every number in agent-written sections (source: facts or draft)
-   must appear in data/facts.json, data/run_log.json, or the template itself.
+1. Faithfulness: in facts sections, every number must be cited, like
+   {9:lapsed_registration_count}, and the cited fact must have that exact value.
+   In draft sections an uncited number is allowed if it exists in the facts.
 2. Structure: every section in the template is present, with the same owner.
 3. Approval: an approved doc needs approved_by, and its human-owned sections
    must be filled in.
@@ -29,12 +30,40 @@ VALID_STATUS = {"draft", "in-review", "approved"}
 NUMBER = re.compile(r"(?<![\w.\-])\d[\d,]*(?:\.\d+)?(?![\w])")
 MARKER = re.compile(r"<!--\s*source:\s*(facts|draft|human)\s*-->")
 LIST_PREFIX = re.compile(r"^\s*\d+\.\s")
+# Dates and times like 2026-12-13 or 2026-12-14T01:06:45Z are not counts.
+DATE = re.compile(r"\d{4}-\d{2}-\d{2}(?:T[\d:.]+(?:Z|[+-]\d{2}:\d{2})?)?")
+
+# A cited number looks like {9:lapsed_registration_count}.
+# Left of the colon: the number the reader sees.
+# Right of the colon: the name of the fact it came from.
+# Dots reach inside a group: {0:missing_values.legal_name}
+CITATION = re.compile(r"\{(\d[\d,]*(?:\.\d+)?):([\w.]+)\}")
+
+
+def lookup(key, sources):
+    """Find a fact by name, like "missing_values.legal_name".
+
+    Looks in each source in turn (facts.json, then run_log.json).
+    Returns None if no source has it.
+    """
+    for source in sources:
+        value = source
+        for part in key.split("."):          # walk one level per dot
+            if isinstance(value, dict) and part in value:
+                value = value[part]
+            else:
+                value = None
+                break
+        if value is not None:
+            return value
+    return None
 
 
 def numbers_in(text):
     found = set()
     for line in text.splitlines():
         line = LIST_PREFIX.sub("", line)  # "1. Fetch" is a list, not a claim
+        line = DATE.sub("", line)
         for match in NUMBER.findall(line):
             found.add(match.replace(",", "").rstrip("."))
     return found
@@ -84,10 +113,12 @@ def check(doc_path):
         _, template_body = split_front_matter(f.read())
 
     with open(FACTS_FILE) as f:
-        allowed = numbers_in_json(json.load(f))
+        facts = json.load(f)
     with open(LOG_FILE) as f:
-        allowed |= numbers_in_json(json.load(f))
-    allowed |= numbers_in(template_body)
+        log = json.load(f)
+    sources = [facts, log]
+    allowed = numbers_in_json(facts) | numbers_in_json(log)
+    template_numbers = numbers_in(template_body)
 
     # 1. Faithfulness
     doc_sections = sections(body)
@@ -96,12 +127,27 @@ def check(doc_path):
         if owner == "human":
             continue
         for line in text.splitlines():
-            for number in numbers_in(line):
+            # Each cited number: does the fact it names really have that value?
+            # This catches a true number under the wrong label, e.g. two numbers swapped.
+            for shown, key in CITATION.findall(line):
                 checked += 1
-                if number in allowed:
-                    verified += 1
+                actual = lookup(key, sources)
+                if actual is None:
+                    problems.append(f"{heading}: cites {key!r}, which is not a fact -> {line.strip()}")
+                elif str(actual) != shown.replace(",", ""):
+                    problems.append(f"{heading}: shows {shown} but {key} is {actual} -> {line.strip()}")
                 else:
-                    problems.append(f"{heading}: {number!r} is not in facts.json or run_log.json -> {line.strip()}")
+                    verified += 1
+
+            # Any number left after removing citations has no source attached.
+            for number in numbers_in(CITATION.sub("", line)):
+                if number in template_numbers:
+                    continue  # words copied from the template, not a claim
+                checked += 1
+                if owner == "draft" and number in allowed:
+                    verified += 1  # drafts get a person's review, so "it exists" is enough
+                else:
+                    problems.append(f"{heading}: {number!r} has no citation like {{{number}:fact_name}} -> {line.strip()}")
 
     # 2. Structure
     expected = [(o, h) for o, h, _ in sections(template_body)]

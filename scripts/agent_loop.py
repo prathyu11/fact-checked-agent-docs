@@ -96,7 +96,8 @@ def fix_prompt(doc_type, doc_rel, problems):
     return (
         f"The check failed on {doc_rel}. Problems:\n{listed}\n\n"
         f"Fix only these problems in {doc_rel}, following "
-        f".github/skills/technical-documentation/SKILL.md. Every number must come from "
+        f".github/skills/technical-documentation/SKILL.md. Write every number with its "
+        f"source, like {{9:lapsed_registration_count}}, using a fact name from "
         f"data/facts.json or data/run_log.json. Keep everything else as it is. "
         f"Do not edit any other file."
     )

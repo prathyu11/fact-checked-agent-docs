@@ -1,4 +1,4 @@
-"""Tests for check.py: a correct doc passes, a wrong number or a fake approval fails."""
+"""Tests for check.py: a correct doc passes; a wrong, uncited or mislabeled number fails; so does a fake approval."""
 import json
 import os
 import shutil
@@ -13,6 +13,7 @@ REPO = os.path.join(os.path.dirname(__file__), "..")
 TEMPLATES = os.path.join(REPO, ".github", "skills", "technical-documentation", "templates")
 
 FACTS = {"subsidiary_count": 26, "country_count": 14, "lapsed_registration_count": 2,
+         "registration_status_counts": {"ISSUED": 24, "LAPSED": 2},
          "golden_copy_date": "2026-12-13T08:00:00Z"}
 LOG = {"status": "success", "api_calls": 2, "retries": 0, "duration_seconds": 1.42}
 
@@ -32,7 +33,8 @@ def make_doc(repo, replacements=(), front=None):
         text = f.read()
     text = text.replace(
         "Two or three sentences: how many records were checked, and the most important\nissue found, if any.",
-        "We checked 26 subsidiaries across 14 countries. 2 have lapsed registrations.")
+        "We checked {26:subsidiary_count} subsidiaries across {14:country_count} countries. "
+        "{2:lapsed_registration_count} have lapsed registrations.")
     for old, new in replacements:
         text = text.replace(old, new)
     path = repo / "doc.md"
@@ -47,14 +49,42 @@ def test_correct_doc_passes(repo):
 
 
 def test_wrong_number_fails(repo):
-    doc = make_doc(repo, [("We checked 26", "We checked 27")])
+    doc = make_doc(repo, [("{26:subsidiary_count}", "{27:subsidiary_count}")])
     problems, _, checked, verified = check.check(doc)
-    assert any("'27'" in p for p in problems)
+    assert any("shows 27 but subsidiary_count is 26" in p for p in problems)
     assert verified == checked - 1
 
 
+def test_true_number_with_wrong_label_fails(repo):
+    # 14 is a real fact (country_count), but not the subsidiary count.
+    # The old check passed this; citing the fact name catches it.
+    doc = make_doc(repo, [("{26:subsidiary_count}", "{14:subsidiary_count}")])
+    problems, _, _, _ = check.check(doc)
+    assert any("shows 14 but subsidiary_count is 26" in p for p in problems)
+
+
+def test_nested_fact_passes(repo):
+    doc = make_doc(repo, [("{2:lapsed_registration_count} have",
+                           "{2:registration_status_counts.LAPSED} have")])
+    problems, _, _, _ = check.check(doc)
+    assert problems == []
+
+
+def test_unknown_fact_fails(repo):
+    doc = make_doc(repo, [("{26:subsidiary_count}", "{26:made_up_fact}")])
+    problems, _, _, _ = check.check(doc)
+    assert any("'made_up_fact', which is not a fact" in p for p in problems)
+
+
+def test_uncited_number_fails(repo):
+    # 26 is true, but it has no citation, so nobody can tell where it came from.
+    doc = make_doc(repo, [("{26:subsidiary_count}", "26")])
+    problems, _, _, _ = check.check(doc)
+    assert any("'26' has no citation" in p for p in problems)
+
+
 def test_ids_and_dates_are_not_claims(repo):
-    doc = make_doc(repo, [("We checked 26", "Data as of 2026-12-13. Parent LEI 549300NUB6D2R1ITYR45. We checked 26")])
+    doc = make_doc(repo, [("We checked", "Data as of 2026-12-13. Parent LEI 549300NUB6D2R1ITYR45. We checked")])
     problems, _, _, _ = check.check(doc)
     assert problems == []
 

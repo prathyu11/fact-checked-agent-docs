@@ -31,8 +31,11 @@ do not improvise one. Say which two types are supported and ask which to use.
 
 ## Rules
 
-- **Numbers:** every number you write must appear in `data/facts.json` or
-  `data/run_log.json`, written the same way. Do not round, add up, or work out
+- **Numbers:** write every number with the fact it came from, like
+  `{9:lapsed_registration_count}`. Use the fact's exact name from
+  `data/facts.json` or `data/run_log.json`, with dots for nested facts:
+  `{0:missing_values.legal_name}`, `{17:registration_status_counts.ISSUED}`.
+  The value must match the fact exactly. Do not round, add up, or work out
   new numbers such as percentages. If a number you want is not there, leave it
   out and note what is missing in Open questions.
 - **Section owners:** each section starts with a marker.
