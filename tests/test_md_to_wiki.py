@@ -87,3 +87,8 @@ def test_dry_run_changes_nothing_but_previews(repo):
     assert md_to_wiki.main([doc]) == 0
     assert not (repo / "publish_state.json").exists()
     assert (repo / "build" / "data-quality-report.xhtml").exists()
+
+
+def test_citations_become_plain_numbers():
+    storage = md_to_wiki.md_to_storage("| Lapsed | {9:lapsed_registration_count} |\n|---|---|\n")
+    assert "9" in storage and "lapsed_registration_count" not in storage

@@ -57,6 +57,7 @@ def table_cells(line):
 
 
 def md_to_storage(markdown):
+    markdown = check.CITATION.sub(r"\1", markdown)  # readers see "9", not "{9:fact_name}"
     lines = COMMENT.sub("", markdown).splitlines()
     out, paragraph, list_tag, table, code = [], [], None, None, None
 

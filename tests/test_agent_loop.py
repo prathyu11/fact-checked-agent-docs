@@ -12,8 +12,9 @@ import agent_loop  # noqa: E402
 import check  # noqa: E402
 
 FACTS = {"subsidiary_count": 26, "country_count": 14, "lapsed_registration_count": 2}
-GOOD = "We checked 26 subsidiaries across 14 countries. 2 have lapsed registrations."
-BAD = "We checked 27 subsidiaries across 14 countries. 2 have lapsed registrations."
+GOOD = ("We checked {26:subsidiary_count} subsidiaries across {14:country_count} countries. "
+        "{2:lapsed_registration_count} have lapsed registrations.")
+BAD = GOOD.replace("{26:", "{27:")
 SUMMARY = ("Two or three sentences: how many records were checked, and the most important\n"
            "issue found, if any.")
 
@@ -75,16 +76,16 @@ def test_fixes_itself_from_check_feedback(repo, monkeypatch):
     record = agent_loop.run("data-quality-report", 3)
     assert record["outcome"] == "passed"
     assert [a["problems"] for a in record["attempts"]] == [1, 0]
-    assert "'27' is not in facts.json" in prompts[1]  # the agent was told exactly what failed
+    assert "shows 27 but subsidiary_count is 26" in prompts[1]  # the agent was told exactly what failed
     assert record["total_cost_usd"] == 0.1
 
 
 def test_hands_to_human_after_max_attempts(repo, monkeypatch):
-    fake_agent(repo, monkeypatch, [BAD, BAD.replace("27", "28"), BAD.replace("27", "29")])
+    fake_agent(repo, monkeypatch, [BAD, BAD.replace("{27:", "{28:"), BAD.replace("{27:", "{29:")])
     record = agent_loop.run("data-quality-report", 3)
     assert record["outcome"] == "needs_human"
     assert len(record["attempts"]) == 3
-    assert any("'29'" in p for p in record["open_problems"])
+    assert any("shows 29" in p for p in record["open_problems"])
 
 
 def test_aborts_if_agent_edits_the_facts(repo, monkeypatch):
